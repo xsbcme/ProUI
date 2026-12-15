@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      var coverSupport = 'CSS' in window && typeof CSS.supports === 'function' && (CSS.supports('top: env(a)') ||
+        CSS.supports('top: constant(a)'))
+      document.write(
+        '<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' +
+        (coverSupport ? ', viewport-fit=cover' : '') + '" />')
+    </script>
+    <title>ProUI 高性能 uni-app 组件库 · pro-table 等组件</title>
+    <meta name="description" content="ProUI 是面向 uni-app 的高性能组件库，旗下 pro-table 基于 Canvas 单画布分层渲染，支持虚拟滚动、固定列、合并单元格、排序、树形数据、行选择、自定义渲染等，覆盖 H5、App、微信小程序。" />
+    <meta name="keywords" content="ProUI,uni-app组件库,canvas表格,uni-app表格,高性能表格,虚拟滚动,固定列,pro-table,uniapp组件" />
+    <meta name="author" content="ProUI" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/png" href="/static/logo.png" />
+    <link rel="canonical" href="https://proui.xsbcme.cn/" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ProUI 高性能 uni-app 组件库" />
+    <meta property="og:description" content="ProUI · uni-app 高性能跨端组件库。体验 pro-table 的行列虚拟滚动、固定列、合并单元格和树形数据。" />
+    <meta property="og:image" content="/static/logo.png" />
+    <meta property="og:locale" content="zh_CN" />
+    <!--preload-links-->
+    <!--app-context-->
+  </head>
+  <body>
+    <div id="app"><!--app-html--></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

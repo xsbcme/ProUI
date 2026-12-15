@@ -1,0 +1,255 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "ProUI 组件库"
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "pages/pro-table",
+			"name": "pro-table",
+			"pages": [
+				{
+					"path": "index/index",
+					"style": {
+						"navigationBarTitleText": "pro-table 演示",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "ct-basic/index",
+					"style": {
+						"navigationBarTitleText": "基础表格",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-fixed-col/index",
+					"style": {
+						"navigationBarTitleText": "多级表头 + 固定列",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-fixed-rows/index",
+					"style": {
+						"navigationBarTitleText": "固定行 & 合并单元格",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-span/index",
+					"style": {
+						"navigationBarTitleText": "合并单元格",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-hover/index",
+					"style": {
+						"navigationBarTitleText": "悬停高亮",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-selection/index",
+					"style": {
+						"navigationBarTitleText": "单元格选区",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-virtual-col/index",
+					"style": {
+						"navigationBarTitleText": "列虚拟滚动",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-virtual/index",
+					"style": {
+						"navigationBarTitleText": "大数据虚拟滚动",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-custom/index",
+					"style": {
+						"navigationBarTitleText": "自定义单元格渲染",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-overflow/index",
+					"style": {
+						"navigationBarTitleText": "文字溢出控制",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-wrap-render/index",
+					"style": {
+						"navigationBarTitleText": "多行文字着色",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-tooltip/index",
+					"style": {
+						"navigationBarTitleText": "Tooltip 提示",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-rowselect/index",
+					"style": {
+						"navigationBarTitleText": "多选 checkbox",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-rowselect-radio/index",
+					"style": {
+						"navigationBarTitleText": "单选 radio",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-style/index",
+					"style": {
+						"navigationBarTitleText": "自定义样式",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-resize/index",
+					"style": {
+						"navigationBarTitleText": "列/行大小拖拽",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-trend/index",
+					"style": {
+						"navigationBarTitleText": "走势图 Overlay",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-dynamic/index",
+					"style": {
+						"navigationBarTitleText": "动态数据",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-loading/index",
+					"style": {
+						"navigationBarTitleText": "加载状态",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-api/index",
+					"style": {
+						"navigationBarTitleText": "组件 API",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-showcase/index",
+					"style": {
+						"navigationBarTitleText": "综合展示",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-sort/index",
+					"style": {
+						"navigationBarTitleText": "列排序",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-actions/index",
+					"style": {
+						"navigationBarTitleText": "操作列按钮",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-loadmore/index",
+					"style": {
+						"navigationBarTitleText": "上拉加载更多",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-tree/index",
+					"style": {
+						"navigationBarTitleText": "树形数据",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-pagination/index",
+					"style": {
+						"navigationBarTitleText": "表格分页",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				},
+				{
+					"path": "ct-lottery/index",
+					"style": {
+						"navigationBarTitleText": "双区数字走势图",
+						"navigationStyle": "custom",
+						"pageOrientation": "landscape"
+					}
+				}
+			]
+		}
+	],
+	"preloadRule": {
+		"pages/index/index": {
+			"network": "all",
+			"packages": ["pro-table"]
+		}
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "ProUI 组件库",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
