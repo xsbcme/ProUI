@@ -11,7 +11,7 @@
     "表格",
     "虚拟滚动"
 ],
-  "repository": "",
+  "repository": "https://github.com/xsbcme/ProUI",
   "engines": {
     "HBuilderX": "^3.6.0",
     "uni-app": "^5.06",

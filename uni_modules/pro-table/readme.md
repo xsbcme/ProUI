@@ -2,6 +2,8 @@
 
 **Vue 3 · TypeScript · H5 / 微信小程序 / App-vue（Android）**　[版本记录](https://proui.xsbcme.cn/changelog/) · [扫码体验](#在线体验)
 
+[GitHub 源码](https://github.com/xsbcme/ProUI/tree/main/uni_modules/pro-table) · [反馈问题](https://github.com/xsbcme/ProUI/issues) · [MIT 许可证](https://github.com/xsbcme/ProUI/blob/main/uni_modules/pro-table/LICENSE)
+
 一张门店日报，既要按销售额排序，也要让人看出最近两周的走势。`pro-table` 把表头、单元格、固定区和交互反馈画在同一张 Canvas 上。你可以直接传入 `columns` 和 `data`，再给需要突出显示的列加上折线、进度条或操作按钮。
 
 <p align="center">
