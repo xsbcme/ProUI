@@ -1,0 +1,54 @@
+{
+  "title": "开源 ProUI：用 Canvas 做一张 uni-app 多端表格",
+  "summary": "手机上的表格既要横向看两周数据，又要固定门店、表头和合计。我把这些需求做成了开源的 uni-app 表格组件 pro-table：从一张门店日报出发，介绍安装、固定列、自定义绘制与行列虚拟化，也说明 Canvas 表格的使用边界。",
+  "platform": "juejin",
+  "language": "zh-CN",
+  "column_name": "ProUI 组件开发与实战",
+  "column_url": null,
+  "component": "pro-table",
+  "component_version": "1.0.12",
+  "source_commit": "5e0e0615a34a4403239c3409e7078e90b651c0d1",
+  "category": "前端",
+  "tag_candidates": [
+    "uni-app",
+    "Vue.js",
+    "TypeScript"
+  ],
+  "status": "ready_for_review",
+  "prepared_on": "2026-12-15",
+  "planned_date": null,
+  "published_at": null,
+  "published_url": null,
+  "plugin_url": "https://ext.dcloud.net.cn/plugin?id=27742",
+  "docs_url": "https://proui.xsbcme.cn/components/pro-table/",
+  "demo_url": "https://proui.xsbcme.cn/examples/",
+  "repository_url": "https://github.com/xsbcme/ProUI",
+  "cover": "./assets/cover.png",
+  "images": [
+    {
+      "file": "./assets/frozen-scroll.gif",
+      "source": "uni_modules/pro-table/docs/images/frozen-scroll.gif"
+    },
+    {
+      "file": "./assets/sales-dashboard.png",
+      "source": "uni_modules/pro-table/docs/images/sales-dashboard.png"
+    },
+    {
+      "file": "./assets/schedule.png",
+      "source": "uni_modules/pro-table/docs/images/schedule.png"
+    },
+    {
+      "file": "./assets/quick-start.png",
+      "source": "uni_modules/pro-table/docs/images/quick-start.png"
+    },
+    {
+      "file": "./assets/heatmap.png",
+      "source": "uni_modules/pro-table/docs/images/heatmap.png"
+    }
+  ],
+  "examples": [
+    "./examples/quick-start.vue",
+    "./examples/progress-rate.vue"
+  ],
+  "verification": "基于公开源码快照核对；本次准备不代表重新完成 H5、小程序或 App 真机验证。"
+}

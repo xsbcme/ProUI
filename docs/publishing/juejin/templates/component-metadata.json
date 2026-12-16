@@ -1,0 +1,35 @@
+{
+  "title": "{{文章标题}}",
+  "summary": "{{摘要}}",
+  "platform": "juejin",
+  "language": "zh-CN",
+  "column_name": "ProUI 组件开发与实战",
+  "column_url": null,
+  "component": "{{组件名}}",
+  "component_version": "{{正式模块版本}}",
+  "source_commit": null,
+  "category": "前端",
+  "tag_candidates": [
+    "uni-app",
+    "Vue.js",
+    "TypeScript"
+  ],
+  "status": "draft",
+  "planned_date": null,
+  "published_at": null,
+  "published_url": null,
+  "plugin_url": "{{该组件自己的 DCloud 插件市场 URL，不复用其他组件 ID}}",
+  "docs_url": "{{官网组件文档}}",
+  "demo_url": "{{官网可运行示例}}",
+  "repository_url": "https://github.com/xsbcme/ProUI",
+  "cover": "./assets/cover.png",
+  "images": [
+    {
+      "file": "./assets/demo.png",
+      "source": "{{原始素材相对仓库路径}}",
+      "caption": "{{示例内容}}"
+    }
+  ],
+  "examples": [],
+  "review_notes": "发布前核对正文、截图、公开源码版本及平台范围，发布后填写真实地址。"
+}

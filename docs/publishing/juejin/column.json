@@ -1,0 +1,20 @@
+{
+  "name": "ProUI 组件开发与实战",
+  "description": "围绕 uni-app、Vue 3 和 TypeScript，分享 ProUI 开源组件的实际用法与实现过程。从 pro-table 出发，逐步记录多端适配、数据交互、绘制与性能优化，让每个组件都有能运行的示例、说得清的边界和可复用的接入方法。",
+  "tagline": "从一张表格开始，记录 uni-app 组件的使用与实现。",
+  "language": "zh-CN",
+  "platform": "掘金",
+  "status": "planned",
+  "url": null,
+  "cover": "column-cover-480x270.png",
+  "scope": [
+    "组件接入",
+    "业务场景实战",
+    "实现原理",
+    "多端适配与性能",
+    "版本更新"
+  ],
+  "naming_rule": "专栏使用 ProUI 品牌名，文章标题使用具体组件或实际问题；新组件继续加入同一专栏。",
+  "cover_width": 480,
+  "cover_height": 270
+}

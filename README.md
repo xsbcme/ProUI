@@ -143,6 +143,10 @@ const rows = [
 <p align="center"><img src="./static/wxpay.png" width="160" alt="作者微信赞赏码，非小程序体验码" /></p>
 </details>
 
+## 文章与内容维护
+
+ProUI 的中文文章、专栏规划、配图与可复用模板集中在 [掘金内容目录](./docs/publishing/juejin/README.md) 维护。已发布文章以该目录记录的真实地址为准。
+
 ## 开源协议
 
 ProUI 采用 [MIT 许可证](./LICENSE)。你可以使用、修改、分发和商用本项目。分发本软件的副本或实质性部分时，请保留原版权声明和许可声明。
